@@ -1,3 +1,13 @@
+## 1.3.1
+
+### New Features
+-N/A
+### Improvements
+- Pinned all GitHub Actions in CI and release workflows to full commit SHAs
+- Pinned the release workflow to statsig-publish-sdk-action v2.0.1
+### Fixes
+-N/A
+
 ## 1.3.0
 
 ### New Features
